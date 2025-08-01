@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ビジネス用語翻訳アプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏢 ビジネス用語を簡単に！</h1>
+            <p>難しいビジネス用語を高校生にもわかる言葉に翻訳します</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <textarea 
+                    id="inputText" 
+                    placeholder="ビジネス用語を含む文章を入力してください..."
+                    rows="4"
+                ></textarea>
+                <button id="translateBtn">翻訳する</button>
+            </div>
+
+            <div class="output-section">
+                <h3>翻訳結果：</h3>
+                <div id="outputText" class="output-area">
+                    翻訳結果がここに表示されます
+                </div>
+            </div>
+
+            <div class="dictionary-section">
+                <h3>よく使われるビジネス用語：</h3>
+                <div id="popularTerms" class="term-list">
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
